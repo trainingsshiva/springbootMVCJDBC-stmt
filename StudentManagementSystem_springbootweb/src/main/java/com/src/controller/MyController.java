@@ -34,7 +34,7 @@ public class MyController {
 	@RequestMapping("/")
 	public String homePage()
 	{
-		
+		System.out.println("hello everyone");
 		return "index";
 	}
 	
